@@ -1,0 +1,85 @@
+2026-07-17 00:02:34.637 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T00:02:34.6371307+05:30"
+2026-07-17 00:10:34.882 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T00:10:34.8822102+05:30"
+2026-07-17 00:18:34.885 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T00:18:34.8854881+05:30"
+2026-07-17 15:30:00.403 +05:30 [INF] Configured endpoint appointment-booked-notification-queue, Consumer: HealthAxis.API.Consumers.AppointmentBookedConsumer
+2026-07-17 15:30:00.679 +05:30 [INF] HealthAxis heartbeat service started at "2026-07-17T15:30:00.6789413+05:30"
+2026-07-17 15:30:00.680 +05:30 [INF] Notification cleanup service started at "2026-07-17T15:30:00.6802399+05:30"
+2026-07-17 15:30:00.684 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T15:30:00.6846959+05:30"
+2026-07-17 15:30:01.182 +05:30 [INF] Now listening on: https://localhost:7224
+2026-07-17 15:30:01.185 +05:30 [INF] Now listening on: http://localhost:5184
+2026-07-17 15:30:01.280 +05:30 [INF] Bus started: "rabbitmq://localhost/"
+2026-07-17 15:30:01.340 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-17 15:30:01.351 +05:30 [INF] Hosting environment: Development
+2026-07-17 15:30:01.354 +05:30 [INF] Content root path: C:\Sprint3\HealthAxis\HealthAxis API
+2026-07-17 15:30:03.369 +05:30 [INF] Notification cleanup completed. No old notifications found.
+2026-07-17 15:38:00.691 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T15:38:00.6905785+05:30"
+2026-07-17 15:46:00.701 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T15:46:00.7013361+05:30"
+2026-07-17 15:52:35.349 +05:30 [INF] HTTP OPTIONS /api/auth/login responded 204 in 2.6758 ms
+2026-07-17 15:52:36.261 +05:30 [INF] HTTP POST /api/auth/login responded 200 in 891.8826 ms
+2026-07-17 15:52:36.288 +05:30 [INF] HTTP OPTIONS /api/appointments responded 204 in 0.5197 ms
+2026-07-17 15:52:36.288 +05:30 [INF] HTTP OPTIONS /api/patients/me/health-records responded 204 in 0.5197 ms
+2026-07-17 15:52:36.449 +05:30 [WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-07-17 15:52:36.517 +05:30 [INF] HTTP GET /api/appointments responded 200 in 222.6726 ms
+2026-07-17 15:52:36.643 +05:30 [INF] HTTP GET /api/patients/me/health-records responded 200 in 346.5926 ms
+2026-07-17 15:54:00.710 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T15:54:00.7099776+05:30"
+2026-07-17 16:02:00.715 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T16:02:00.7152729+05:30"
+2026-07-17 16:02:13.243 +05:30 [INF] HTTP OPTIONS /api/appointments responded 204 in 0.3604 ms
+2026-07-17 16:02:13.401 +05:30 [INF] HTTP GET /api/appointments responded 200 in 150.9429 ms
+2026-07-17 16:02:18.180 +05:30 [INF] HTTP OPTIONS /api/doctors responded 204 in 0.0778 ms
+2026-07-17 16:02:18.232 +05:30 [INF] HTTP GET /api/doctors responded 200 in 46.7702 ms
+2026-07-17 16:02:35.848 +05:30 [INF] HTTP OPTIONS /api/doctors/1 responded 204 in 0.0808 ms
+2026-07-17 16:02:35.902 +05:30 [INF] HTTP GET /api/doctors/1 responded 200 in 47.5590 ms
+2026-07-17 16:02:54.888 +05:30 [INF] HTTP OPTIONS /api/doctors/1/availability responded 204 in 0.1150 ms
+2026-07-17 16:02:55.119 +05:30 [INF] HTTP GET /api/doctors/1/availability responded 200 in 224.1248 ms
+2026-07-17 16:02:59.445 +05:30 [INF] HTTP OPTIONS /api/appointments responded 204 in 0.1064 ms
+2026-07-17 16:02:59.577 +05:30 [INF] Garnet availability cache invalidated. DoctorId 1, AppointmentId 36, ScheduledDate 2026-08-25, CacheKey doctors:1:availability:2026-08-25
+2026-07-17 16:02:59.579 +05:30 [INF] Appointment booked successfully. AppointmentId 36, PatientId 1, DoctorId 1, PatientName Aniket Singh, ScheduledDate 2026-08-25, TimeSlot 09:30-10:00
+2026-07-17 16:02:59.583 +05:30 [INF] Publishing AppointmentBookedEvent. AppointmentId 36, PatientName Aniket Singh, DoctorId 1, ScheduledDate 2026-08-25, TimeSlot 09:30-10:00
+2026-07-17 16:02:59.698 +05:30 [INF] AppointmentBookedEvent published successfully. AppointmentId 36, DoctorId 1
+2026-07-17 16:02:59.701 +05:30 [INF] HTTP POST /api/appointments responded 200 in 250.7787 ms
+2026-07-17 16:02:59.742 +05:30 [INF] 
+==========================
+APPOINTMENT EVENT RECEIVED
+==========================
+
+Event Type  : AppointmentBookedEvent
+Appointment : 36
+Patient     : Aniket Singh
+Doctor      : 1
+Date        : 25-08-2026
+Time Slot   : 09:30-10:00
+Received At : 17-07-2026 16:02:59
+
+==========================
+
+2026-07-17 16:03:00.721 +05:30 [INF] HTTP GET /api/appointments responded 200 in 6.9779 ms
+2026-07-17 16:10:00.728 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T16:10:00.7282457+05:30"
+2026-07-17 16:18:00.746 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T16:18:00.7458596+05:30"
+2026-07-17 16:26:00.763 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T16:26:00.7633047+05:30"
+2026-07-17 16:30:03.527 +05:30 [INF] Notification cleanup completed. No old notifications found.
+2026-07-17 16:34:00.779 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T16:34:00.7796579+05:30"
+2026-07-17 16:42:00.783 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T16:42:00.7833812+05:30"
+2026-07-17 16:50:00.790 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T16:50:00.7906733+05:30"
+2026-07-17 16:58:00.804 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T16:58:00.8047673+05:30"
+2026-07-17 17:06:00.815 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T17:06:00.8158279+05:30"
+2026-07-17 17:14:00.824 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T17:14:00.8243056+05:30"
+2026-07-17 17:22:00.832 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T17:22:00.8318429+05:30"
+2026-07-17 17:30:00.847 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T17:30:00.8472570+05:30"
+2026-07-17 17:30:03.703 +05:30 [INF] Notification cleanup completed. No old notifications found.
+2026-07-17 17:38:00.852 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T17:38:00.8523877+05:30"
+2026-07-17 17:46:00.865 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T17:46:00.8650371+05:30"
+2026-07-17 17:54:00.879 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T17:54:00.8773591+05:30"
+2026-07-17 20:45:40.884 +05:30 [INF] HTTP OPTIONS /api/appointments responded 204 in 7.2343 ms
+2026-07-17 20:48:14.994 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T20:48:14.9942377+05:30"
+2026-07-17 20:51:28.155 +05:30 [INF] HTTP OPTIONS /api/appointments responded 204 in 0.1357 ms
+2026-07-17 20:51:28.259 +05:30 [INF] HTTP GET /api/appointments responded 401 in 68.1689 ms
+2026-07-17 20:56:15.043 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T20:56:15.0435959+05:30"
+2026-07-17 21:04:15.053 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T21:04:15.0534047+05:30"
+2026-07-17 21:12:15.112 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T21:12:15.1117932+05:30"
+2026-07-17 21:16:18.122 +05:30 [INF] Notification cleanup completed. No old notifications found.
+2026-07-17 21:20:15.184 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T21:20:15.1840724+05:30"
+2026-07-17 21:28:15.211 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T21:28:15.2112176+05:30"
+2026-07-17 21:36:15.240 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T21:36:15.2403596+05:30"
+2026-07-17 21:44:15.278 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T21:44:15.2779232+05:30"
+2026-07-17 21:52:15.330 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T21:52:15.3299217+05:30"
+2026-07-17 22:00:15.373 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-17T22:00:15.3737382+05:30"

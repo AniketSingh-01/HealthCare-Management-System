@@ -1,0 +1,91 @@
+2026-07-22 09:34:59.037 +05:30 [INF] Configured endpoint appointment-booked-notification-queue, Consumer: HealthAxis.API.Consumers.AppointmentBookedConsumer
+2026-07-22 09:34:59.376 +05:30 [INF] HealthAxis heartbeat service started at "2026-07-22T09:34:59.3693351+05:30"
+2026-07-22 09:34:59.376 +05:30 [INF] Notification cleanup service started at "2026-07-22T09:34:59.3765677+05:30"
+2026-07-22 09:34:59.388 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-22T09:34:59.3874155+05:30"
+2026-07-22 09:35:01.135 +05:30 [INF] Now listening on: https://localhost:7224
+2026-07-22 09:35:01.446 +05:30 [INF] Bus started: "rabbitmq://localhost/"
+2026-07-22 09:35:01.494 +05:30 [INF] Now listening on: http://localhost:5184
+2026-07-22 09:35:02.103 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-22 09:35:02.595 +05:30 [INF] Hosting environment: Development
+2026-07-22 09:35:02.785 +05:30 [INF] Content root path: C:\Sprint3\HealthAxis\HealthAxis API
+2026-07-22 09:35:08.906 +05:30 [INF] Notification cleanup completed. No old notifications found.
+2026-07-22 09:35:58.714 +05:30 [INF] HTTP OPTIONS /api/auth/login responded 204 in 2.1258 ms
+2026-07-22 09:35:59.271 +05:30 [INF] HTTP POST /api/auth/login responded 200 in 545.1942 ms
+2026-07-22 09:35:59.305 +05:30 [INF] HTTP OPTIONS /api/patients/me/health-records responded 204 in 0.4208 ms
+2026-07-22 09:35:59.305 +05:30 [INF] HTTP OPTIONS /api/appointments responded 204 in 0.3625 ms
+2026-07-22 09:35:59.489 +05:30 [WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-07-22 09:35:59.563 +05:30 [INF] HTTP GET /api/appointments responded 200 in 249.3697 ms
+2026-07-22 09:35:59.694 +05:30 [INF] HTTP GET /api/patients/me/health-records responded 200 in 383.2415 ms
+2026-07-22 09:36:10.881 +05:30 [INF] HTTP OPTIONS /api/doctors responded 204 in 0.1177 ms
+2026-07-22 09:36:10.923 +05:30 [INF] HTTP GET /api/doctors responded 200 in 37.3655 ms
+2026-07-22 09:36:12.408 +05:30 [INF] HTTP OPTIONS /api/doctors/4 responded 204 in 0.0641 ms
+2026-07-22 09:36:12.469 +05:30 [INF] HTTP GET /api/doctors/4 responded 200 in 53.5440 ms
+2026-07-22 09:36:18.772 +05:30 [INF] HTTP OPTIONS /api/doctors/4/availability responded 204 in 0.2446 ms
+2026-07-22 09:36:18.790 +05:30 [INF] HTTP GET /api/doctors/4/availability responded 200 in 12.5303 ms
+2026-07-22 09:36:29.826 +05:30 [INF] HTTP OPTIONS /api/doctors responded 204 in 0.0735 ms
+2026-07-22 09:36:29.835 +05:30 [INF] HTTP GET /api/doctors responded 200 in 4.0476 ms
+2026-07-22 09:42:59.396 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-22T09:42:59.3968654+05:30"
+2026-07-22 12:15:40.070 +05:30 [INF] Configured endpoint appointment-booked-notification-queue, Consumer: HealthAxis.API.Consumers.AppointmentBookedConsumer
+2026-07-22 12:15:40.199 +05:30 [INF] HealthAxis heartbeat service started at "2026-07-22T12:15:40.1986695+05:30"
+2026-07-22 12:15:40.201 +05:30 [INF] Notification cleanup service started at "2026-07-22T12:15:40.2016901+05:30"
+2026-07-22 12:15:40.203 +05:30 [INF] HealthAxis heartbeat service is running at "2026-07-22T12:15:40.2034410+05:30"
+2026-07-22 12:15:40.312 +05:30 [INF] Now listening on: http://localhost:5000
+2026-07-22 12:15:40.314 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-22 12:15:40.315 +05:30 [INF] Hosting environment: Production
+2026-07-22 12:15:40.317 +05:30 [INF] Content root path: C:\Sprint3\HealthAxis\HealthAxis API
+2026-07-22 12:15:40.470 +05:30 [INF] Bus started: "rabbitmq://localhost/"
+2026-07-22 12:15:41.325 +05:30 [ERR] An error occurred using the connection to database '' on server ''.
+2026-07-22 12:15:41.337 +05:30 [ERR] An exception occurred while iterating over the results of a query for context type 'HealthAxis.API.Data.HealthAxisDbContext'.
+System.InvalidOperationException: The ConnectionString property has not been initialized.
+   at Microsoft.Data.SqlClient.SqlConnection.PermissionDemand()
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.PermissionDemand(DbConnection outerConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.InvalidOperationException: The ConnectionString property has not been initialized.
+   at Microsoft.Data.SqlClient.SqlConnection.PermissionDemand()
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.PermissionDemand(DbConnection outerConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2026-07-22 12:15:41.348 +05:30 [ERR] An error occurred while cleaning old notifications.
+System.InvalidOperationException: The ConnectionString property has not been initialized.
+   at Microsoft.Data.SqlClient.SqlConnection.PermissionDemand()
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.PermissionDemand(DbConnection outerConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at HealthAxis.API.BackgroundServices.NotificationCleanupService.CleanupOldNotificationsAsync(CancellationToken cancellationToken) in C:\Sprint3\HealthAxis\HealthAxis API\BackgroundServices\NotificationCleanupService.cs:line 82
+2026-07-22 12:15:56.781 +05:30 [INF] Application is shutting down...
+2026-07-22 12:15:56.839 +05:30 [INF] Bus stopped: "rabbitmq://localhost/"
+2026-07-22 12:15:56.843 +05:30 [INF] Notification cleanup service stopped at "2026-07-22T12:15:56.8429661+05:30"
+2026-07-22 12:15:56.846 +05:30 [INF] HealthAxis heartbeat service stopped at "2026-07-22T12:15:56.8459769+05:30"
